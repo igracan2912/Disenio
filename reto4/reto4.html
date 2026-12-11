@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Nova</title>
+    <link rel="stylesheet" href="reto4.css">
+
+    <!--
+        Los fallos que veo y he arreglado son los siguientes:
+        - Menu izquiero iconos con tamaño diferente.
+        - Icono de prestamos lo he cambiado por uno de un banco que se entiende mejor.
+        - Seccion de ayuda le he cambiado el icono a uno que se entiende mas y esta mas generalizado.
+        - En "libros prestados" el icono se ha corregido.
+        - En "Usuarios activos" he cambiado el icono por uno que se entienda mejor.
+        - El icono de los 3 puntitos lo he cambiado de lado a cada fila para que se entienda mejor y que sea como un "Mas opciones".
+        - Por ultimo los botones de "Acciones rápidas" no estaban del todo bien por tamaño y por que la papelera no tenia texto y los demas si.
+    -->
+</head>
+<body>
+
+<header>
+    <div class="logo">BN</div>
+    <div>
+        <h1>Biblioteca Nova</h1>
+        <small>Panel de gestión</small>
+    </div>
+
+    <button class="top-button">🔔</button>
+</header>
+
+<div class="layout">
+
+    <aside>
+        <h2>Menú</h2>
+        <a class="menu active" href="#"><span class="icon">🏠</span> Inicio</a>
+        <a class="menu" href="#"><span class="icon">📚</span> Catálogo</a>
+        <a class="menu" href="#"><span class="icon">🏦</span> Préstamos</a>
+        <a class="menu" href="#"><span class="icon">👥</span> Usuarios</a>
+        <a class="menu" href="#"><span class="icon">⚙</span> Configuración</a>
+        <hr>
+
+         <a class="menu" href="#"><span class="icon">ⓘ</span> Ayuda</a>
+    </aside>
+
+    <main>
+
+        <section class="welcome">
+            <div>
+                <p class="blue">PANEL PRINCIPAL</p>
+                <h2>Resumen de la biblioteca</h2>
+                <p>Consulta rápidamente la actividad de hoy.</p>
+            </div>
+
+            <div class="huge-icon">📚</div>
+        </section>
+
+        <section class="cards">
+
+            <article class="card">
+                <div class="card-icon">📖</div>
+                <span>Libros prestados</span>
+                <strong>1284</strong>
+                <small>Este mes</small>
+            </article>
+
+            <article class="card">
+               <div class="card-icon">👥</div>
+                <span>Usuarios activos</span>
+                <strong>684</strong>
+                <small>Últimos 30 días</small>
+            </article>
+
+            <article class="card">
+                 <div class="card-icon">⚠</div>
+                <span>Reservas pendientes</span>
+                <strong>37</strong>
+                <small>Requieren revisión</small>
+            </article>
+        </section>
+
+        <section class="panel">
+            <div class="panel-title">
+                <div>
+                    <h2>Préstamos recientes</h2>
+                    <small>Últimas operaciones</small>
+                </div>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Libro</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                        <th>Mas opciones</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Laura Castro</td>
+                        <td>El infinito en un junco</td>
+                        <td><span class="ok">Activo</span></td>
+                        <td>
+                            <button class="action blue-action">👁</button>
+                            <button class="action pencil">✎</button>
+                            <button class="action trash">🗑️</button>
+                        </td>
+                        <td>
+                            <button class="dots">⁝</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Jorge Pérez</td>
+                        <td>1984</td>
+                        <td><span class="pending">Pendiente</span></td>
+                        <td>
+                            <button class="action blue-action">👁</button>
+                            <button class="action pencil">✎</button>
+                            <button class="action trash">🗑️</button>
+                        </td>
+                        <td>
+                            <button class="dots">⁝</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>María Gómez</td>
+                        <td>La sombra del viento</td>
+                        <td><span class="late">Retrasado</span></td>
+                        <td>
+                            <button class="action blue-action">👁</button>
+                            <button class="action pencil">✎</button>
+                            <button class="action trash">🗑️</button>
+                        </td>
+                        <td>
+                            <button class="dots">⁝</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="panel quick">
+            <div class="panel-title">
+                <div>
+                    <h2>Acciones rápidas</h2>
+                    <small>Acciones habituales</small>
+                </div>
+            </div>
+
+            <div class="quick-buttons">
+
+                <button class="quick-button">
+                    <span class="icon">＋</span> Nuevo préstamo
+                </button>
+
+                <button class="quick-button">
+                    <span class="icon">★</span> Gestionar usuarios
+                </button>
+
+                <button class="quick-button">
+                    <span class="icon">🗑</span> Eliminar
+                </button>
+
+                <button class="quick-button">
+                    <span class="icon">🔍</span> Buscar
+                </button>
+
+            </div>
+        </section>
+
+        <section class="notice">
+             <span class="notice-icon red">!</span>
+            <div>
+                <strong>Hay 5 incidencias</strong>
+                <p>Algunas operaciones necesitan tu atención.</p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

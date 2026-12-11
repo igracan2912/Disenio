@@ -1,0 +1,35 @@
+.contenido {
+    max-width: $ancho-contenido;
+    margin: 0 auto;
+    padding: $espaciado-medio;
+
+    .presentacion {
+        background-color: $color-blanco;
+        padding: $espaciado-grande;
+        margin-bottom: $espaciado-medio;
+        text-align: center;
+
+        h2 {
+            color: $color-principal;
+        }
+
+        .boton {
+            $padding-boton: 10px 20px;
+
+            display: inline-block;
+            padding: $padding-boton;
+            text-decoration: none;
+            margin-top: $espaciado-pequeno;
+
+            &.boton-principal {
+                background-color: $color-principal;
+                color: $color-blanco;
+            }
+
+            &:hover {
+                background-color: $color-secundario;
+                color: $color-texto;
+            }
+        }
+    }
+}

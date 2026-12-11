@@ -1,0 +1,13 @@
+@import 'variables';
+
+body {
+  margin: 0;
+  font-family: $fuente-principal;
+  background-color: $color-fondo;
+  color: $color-texto;
+}
+
+@import 'cabecera';
+@import 'contenido';
+@import 'platos';
+@import 'pie';

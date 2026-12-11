@@ -1,0 +1,23 @@
+.acciones {
+    .boton {
+        padding: 5px;
+        color: yellow;
+        border: 2px solid black;
+        border-radius: 15px;
+        text-decoration: dotted;
+
+        &-azul{
+            background-color: blue;
+        }
+        &-rojo{
+            background-color: red;
+        }
+        &-verde{
+            background-color: green;
+        }
+
+        &:hover{
+            opacity: 0.5;
+        }
+    }
+}

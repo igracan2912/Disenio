@@ -1,0 +1,22 @@
+.cabecera {
+  background-color: $color-principal;
+  color: $color-blanco;
+  padding: $espaciado-medio;
+
+  h1 {
+    margin: 0 0 $espaciado-pequeno 0;
+  }
+
+  .menu {
+    a {
+      color: $color-blanco;
+      text-decoration: none;
+      margin-right: $espaciado-medio;
+
+      &:hover {
+        color: $color-secundario;
+        text-decoration: underline;
+      }
+    }
+  }
+}

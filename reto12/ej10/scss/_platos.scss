@@ -1,0 +1,29 @@
+.platos {
+    h2 {
+        color: $color-principal;
+    }
+
+    .lista-platos {
+        display: flex;
+        gap: $espaciado-medio;
+
+        .tarjeta {
+            background-color: $color-blanco;
+            padding: $espaciado-medio;
+            border: 1px solid #cccccc;
+            flex: 1;
+
+            .precio {
+                font-weight: bold;
+                color: $color-principal;
+            }
+
+            &-destacada {
+                $color-secundario: #e67e22 !global;
+
+                border: 2px solid $color-secundario;
+                background-color: #fff8f0;
+            }
+        }
+    }
+}

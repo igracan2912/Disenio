@@ -1,0 +1,18 @@
+.productos h2,
+.productos h3 {
+  color: #0066ff;
+}
+.productos .lista .tarjeta {
+  background-color: #e9eef5;
+  padding: 30px;
+  margin: 30px;
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 15px;
+  box-shadow: 4px 6px 12px 0px rgba(0, 0, 0, 0.2);
+}
+.productos .lista .tarjeta .precio {
+  color: #333333;
+}
+
+/*# sourceMappingURL=index.css.map */

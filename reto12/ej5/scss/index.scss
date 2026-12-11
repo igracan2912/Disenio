@@ -1,0 +1,29 @@
+.alerta{
+    $color-mensaje: red;
+    background-color: $color-mensaje;
+
+    h2{
+
+    }
+    p{
+
+    }
+}
+
+.informacion{
+    $color-mensaje: blue;
+    background-color: $color-mensaje;
+
+    h2{
+
+    }
+    p{
+        
+    }
+}
+
+body{
+    background-color: $color-mensaje;
+}
+
+//ME DA ERROR DE COMPILACION EN LA LINEA 26 DEL BACKGROUND-COLOR: UNDEFINED VARIABLE. YA QUE NO EXISTE LA VARIABLE EN ESE AMBITO

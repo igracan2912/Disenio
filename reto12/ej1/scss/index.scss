@@ -1,0 +1,20 @@
+$color-principal: #2457a6;
+$color-fondo: #e9eef5;
+$color-texto: #333333;
+$tamano-titulo: 30px;
+
+body{
+    background-color: $color-fondo;
+    color: $color-principal
+}
+.cabecera{
+    h1{
+        font-size: $tamano-titulo;
+    }
+}
+.contenido{
+    color: $color-texto;
+}
+.pie{
+    background-color: $color-principal;
+}

@@ -1,0 +1,193 @@
+<!--
+    He elegido estas tipografias por (TODAS SON SIN SERIFA):
+    - He elegido la Racing Sans One para h1 por que es de competicion y mi web va sobre eso. Podria haber puesto otra con serifa pero esta creo que es la que mas mepga para un h1
+    - En h2 he puesto Oswald que tambien es asi cuadradota sin serifa por que va en amarillo y es la que mas pega para titulillos dentro de las cards
+    - En h3 he puesto Chakra por que junto con el blanco queda muy bien para titulos que no son tan importantes pero quiero que algo llamen la atencion
+    - Para los parrafos he puesto Montserrat con poco weight ya que lo tomo como un subtitulo que aporta informacion sobre cada h3 y solo lo lee el que le interesa ese h3 y esa seccion
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <!--BOOTSTRAP-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!--FUENTES-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet" />
+
+  <!--ESTILOS-->
+  <style>
+    :root {
+
+      /*COLORES*/
+      --color-principal: #d52e18;
+      --color-secundario: #edd83d;
+      --color-fondo: #545f66;
+      --color-hover: #49a078;
+      --color-reserva: #000000;
+      --color-blanco: #ffffff;
+
+      /*TAMAÑOS*/
+      --tam-md: 1rem;
+      --tam-lg: 1.25rem;
+      --tam-xl: 1.75rem;
+      --tam-xxl: 3rem;
+
+      /*ESPACIO ENTRE LINEAS*/
+      --linea-texto: 1.6;
+      --linea-titulo: 1.1;
+    }
+
+    body {
+      background-color: var(--color-fondo);
+      color: var(--color-blanco);
+    }
+
+    h1 {
+      background-color: var(--color-fondo);
+      color: var(--color-blanco);
+
+      font-family: "Racing Sans One", sans-serif;
+      font-size: clamp(2rem, 5vw, var(--tam-xxl));
+      font-weight: 400;
+      font-style: normal;
+      line-height: var(--linea-titulo);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      background-color: var(--color-principal);
+      color: var(--color-blanco);
+
+      font-family: "Oswald", sans-serif;
+      font-size: clamp(1.5rem, 3vw, var(--tam-xl));
+      font-weight: 700;
+      font-style: normal;
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 1.5rem;
+    }
+
+    h3 {
+      background-color: var(--color-principal);
+      color: var(--color-blanco);
+
+      font-family: "Chakra Petch", sans-serif;
+      font-size: var(--tam-lg);
+      font-weight: 600;
+      font-style: normal;
+      line-height: 1.3;
+      margin-top: 1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      background-color: var(--color-principal);
+      color: var(--color-blanco);
+
+      font-family: "Montserrat", sans-serif;
+      font-size: var(--tam-md);
+      font-weight: 300;
+      font-style: normal;
+      line-height: var(--linea-texto);
+      word-spacing: 0.05em;
+      max-width: 70ch;
+      margin-bottom: 1.25rem;
+    }
+
+    .card {
+      background-color: var(--color-principal);
+      color: var(--color-blanco);
+      border: 3px solid var(--color-secundario);
+    }
+
+    .card-title {
+      color: var(--color-secundario);
+    }
+
+    .card-text {
+      color: var(--color-blanco);
+    }
+
+    .btn {
+      background-color: var(--color-secundario);
+      color: var(--color-reserva);
+      border: none;
+    }
+
+    .btn:hover {
+      background-color: var(--color-hover);
+      color: var(--color-blanco);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container py-4">
+    <h1 class="title mx-3 my-3">
+      ULTIMAS CARRERAS EN EL CIRCUITO DE CAMPILLOS
+    </h1>
+
+    <div class="container">
+      <div class="card">
+        <div class="card-body">
+          <h2 class="card-title">PILOTOS:</h2>
+          <h3>Nacido en Paraguay: Rodolfo Jimenez</h3>
+          <p>
+            Rodolfo es un experto piloto que viene del otro lado del charco...
+          </p>
+
+          <hr />
+
+          <h3>Nacido en Islandia: Pedro Chacon</h3>
+          <p>
+            Pedro es un experto piloto que viene del otro lado del charco...
+          </p>
+
+          <a href="#" class="btn"> Ver competiciones de estos pilotos </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-3">
+      <div class="card">
+        <div class="card-body">
+          <h2 class="card-title">COCHES:</h2>
+          <h3>Ford Focus RS MK3</h3>
+          <p>Perteneciente a <b>Rodolfo Jimenez</b> el ford focus...</p>
+
+          <hr />
+
+          <h3>Citroen Saxo VTS</h3>
+          <p>Perteneciente a <b>Pedro Chacón</b> el ford focus...</p>
+
+          <a href="#" class="btn"> Ver competiciones con estos coches </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

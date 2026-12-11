@@ -1,0 +1,17 @@
+// Prueba primero este orden:
+
+/*
+@import "cabecera";
+@import "variables";
+@import "contenido";
+@import "pie";
+*/
+// Después, corrige el orden para que las variables
+// estén disponibles antes de importar los componentes.
+
+@import "variables";
+@import "cabecera";
+@import "contenido";
+@import "pie";
+
+//ESTO SUCEDE YA QUE EL ORDEN IMPORTA, POR QUE SI SE PROCESA LA CABECERA ANTES DE QUE SE DECLAREN LAS VARIABLES PUES NO LAS ENCUENTRA Y FALLA

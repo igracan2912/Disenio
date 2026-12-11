@@ -1,0 +1,61 @@
+$color: blue;
+$padding: 5px;
+$margin: 10px;
+$color-texto: yellow;
+
+.caja-roja {
+    $color: red;
+    background-color: $color;
+    color: $color-texto;
+    padding: $padding;
+    margin: $margin;
+}
+
+.caja-verde {
+    $color: green;
+    background-color: $color;
+    color: $color-texto;
+    padding: $padding;
+    margin: $margin;
+}
+
+.caja-original {
+    background-color: $color;
+    color: $color-texto;
+    padding: $padding;
+    margin: $margin;
+}
+
+
+
+//O TAMBIEN SE PUEDE HACER ASI
+/*
+
+.caja {
+
+    &-roja {
+        $color: red;
+        background-color: $color;
+        color: $color-texto;
+        padding: $padding;
+        margin: $margin;
+    }
+
+    &-verde {
+        $color: green;
+        background-color: $color;
+        color: $color-texto;
+        padding: $padding;
+        margin: $margin;
+    }
+
+    &-original {
+        background-color: $color;
+        color: $color-texto;
+        padding: $padding;
+        margin: $margin;
+    }
+}
+*/
+
+//ESTO SUCEDE YA QUE LA VARIABLE GLOBAL NUNCA SE CAMBIA Y SE HACE COMO UNA "COPIA" EN EL AMBITO DONDE LA SOBREESCRIBES

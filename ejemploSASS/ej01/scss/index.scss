@@ -1,0 +1,14 @@
+$color-principal: #3498db;
+
+body{
+    background-color: $color-principal;
+
+    h1{
+        color: white;
+        text-align: center;
+    }
+
+    h2{
+        padding: 2rem;
+    }
+}

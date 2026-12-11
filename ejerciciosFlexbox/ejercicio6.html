@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .contenedor {
+            display: flex;
+            align-items: center;
+            /* Centra verticalmente las cajas de distinta altura */
+            gap: 2px;
+            /* Espacio entre cada div */
+        }
+
+        .caja {
+            width: var(--w);
+            height: var(--h);
+            font-size: var(--fs);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: sans-serif;
+        }
+
+        /* Colores de fondo de ejemplo */
+        .c1 {
+            background-color: #1abc9c;
+        }
+
+        .c2 {
+            background-color: #3498db;
+        }
+
+        .c3 {
+            background-color: #9b59b6;
+        }
+
+        .c4 {
+            background-color: #34495e;
+        }
+
+        .c5 {
+            background-color: #f1c40f;
+        }
+
+        .c6 {
+            background-color: #e67e22;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="contenedor">
+            <div class="caja c1" style="--w: 25px; --h: 30px; --fs: 12px;">1</div>
+            <div class="caja c2" style="--w: 40px; --h: 60px; --fs: 24px;">2</div>
+            <div class="caja c3" style="--w: 50px; --h: 80px; --fs: 32px;">3</div>
+            <div class="caja c4" style="--w: 70px; --h: 120px; --fs: 52px;">4</div>
+            <div class="caja c5" style="--w: 20px; --h: 20px; --fs: 10px;">5</div>
+            <div class="caja c6" style="--w: 45px; --h: 55px; --fs: 26px;">6</div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333333;
+}
+
+.cabecera {
+  background-color: #8b2635;
+  color: #ffffff;
+  padding: 20px;
+}
+.cabecera h1 {
+  margin: 0 0 10px 0;
+}
+.cabecera .menu a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 20px;
+}
+.cabecera .menu a:hover {
+  color: #d4a373;
+  text-decoration: underline;
+}
+
+.contenido {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.contenido .presentacion {
+  background-color: #ffffff;
+  padding: 40px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.contenido .presentacion h2 {
+  color: #8b2635;
+}
+.contenido .presentacion .boton {
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+.contenido .presentacion .boton.boton-principal {
+  background-color: #8b2635;
+  color: #ffffff;
+}
+.contenido .presentacion .boton:hover {
+  background-color: #d4a373;
+  color: #333333;
+}
+
+.platos h2 {
+  color: #8b2635;
+}
+.platos .lista-platos {
+  display: flex;
+  gap: 20px;
+}
+.platos .lista-platos .tarjeta {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  flex: 1;
+}
+.platos .lista-platos .tarjeta .precio {
+  font-weight: bold;
+  color: #8b2635;
+}
+.platos .lista-platos .tarjeta-destacada {
+  border: 2px solid #e67e22;
+  background-color: #fff8f0;
+}
+
+.pie {
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 4px solid #e67e22;
+}
+
+/*# sourceMappingURL=index.css.map */

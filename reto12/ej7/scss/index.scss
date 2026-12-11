@@ -1,0 +1,32 @@
+$color-principal: blue;
+$margin: 50px;
+
+.cabecera {
+$color-principal: red !global;
+background-color: $color-principal;
+
+font-size:15px;
+margin: $margin;
+}
+.contenido {
+background-color: $color-principal;
+
+font-size:10px;
+margin: $margin;
+}
+.pie {
+background-color: $color-principal;
+
+font-size:5px;
+margin: $margin;
+}
+
+//TODO: RED
+
+
+//DESPUES DE BORRAR !global: 
+//CABECERA: RED
+//CONTENIDO: BLUE
+//PIE: BLUE
+
+//ESTO SUCEDE YA QUE !global SUSTITUYE LA VARIABLE GLOBAL Y NO LA SUSTITUYE EN EL AMBITO

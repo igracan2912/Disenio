@@ -1,0 +1,51 @@
+.caja-roja {
+  background-color: red;
+  color: yellow;
+  padding: 5px;
+  margin: 10px;
+}
+
+.caja-verde {
+  background-color: green;
+  color: yellow;
+  padding: 5px;
+  margin: 10px;
+}
+
+.caja-original {
+  background-color: blue;
+  color: yellow;
+  padding: 5px;
+  margin: 10px;
+}
+
+/*
+
+.caja {
+
+    &-roja {
+        $color: red;
+        background-color: $color;
+        color: $color-texto;
+        padding: $padding;
+        margin: $margin;
+    }
+
+    &-verde {
+        $color: green;
+        background-color: $color;
+        color: $color-texto;
+        padding: $padding;
+        margin: $margin;
+    }
+
+    &-original {
+        background-color: $color;
+        color: $color-texto;
+        padding: $padding;
+        margin: $margin;
+    }
+}
+*/
+
+/*# sourceMappingURL=index.css.map */

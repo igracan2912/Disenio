@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["../scss/index.scss","../scss/_cabecera.scss","../scss/_variables.scss","../scss/_contenido.scss","../scss/_pie.scss"],"names":[],"mappings":"AAEA;AAAA;AAAA;AAAA;AAAA;AAAA;ACFA;EACI,kBCDa;EDEb,QCCK;EDAL,SCCM;;;ACJV;EACI;EACA,QDCK;ECAL,SDCM;;;AEJV;EACI,kBFCQ;EEAR,QFCK;EEAL,SFCM","file":"index.css"}

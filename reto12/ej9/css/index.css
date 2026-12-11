@@ -1,0 +1,25 @@
+/*
+@import "cabecera";
+@import "variables";
+@import "contenido";
+@import "pie";
+*/
+.cabecera {
+  background-color: yellow;
+  margin: 25px;
+  padding: 25px;
+}
+
+.contenido {
+  background-color: red;
+  margin: 25px;
+  padding: 25px;
+}
+
+.pie {
+  background-color: blue;
+  margin: 25px;
+  padding: 25px;
+}
+
+/*# sourceMappingURL=index.css.map */

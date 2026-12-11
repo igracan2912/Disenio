@@ -1,0 +1,23 @@
+.cabecera {
+    background-color: blue;
+    color: white;
+    padding-top: 25px;
+    padding-bottom: 25px;
+
+    h1 {
+        margin: 0px;
+        font-size: 30px;
+    }
+
+    .menu {
+        margin-top: 50px;
+        display: flex;
+        gap: 20px;
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+        }
+    }
+}

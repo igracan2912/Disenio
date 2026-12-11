@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula Digital</title>
+
+  <style>
+    
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0 auto;
+      padding: 10px;
+      max-width: 1200px;
+      background-color: #000000;
+      color: #eeeeee;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    /* CABECERA */
+    header {
+      background-color: #1b4d73;
+      padding: 15px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 22px;
+      margin: 0;
+      color: #ffffff;
+    }
+
+    header p {
+      text-align: right;
+      font-size: 12px;
+      color: #d0dce5;
+      margin: -22px 0 15px;
+    }
+
+    /* NAVEGACIÓN */
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    nav a:hover {
+      color: #8bc9ff;
+      text-decoration: underline;
+    }
+
+    /* CONTENEDOR PRINCIPAL (FLEXBOX) */
+    .container {
+      display: flex;
+      flex-direction: row; /* Estructura en fila para escritorio */
+      align-items: flex-start; /* Alinea los elementos arriba */
+      gap: 20px; /* Separación entre el main y el aside */
+    }
+
+    main {
+      flex: 3; /* Ocupa más espacio proporcionalmente */
+      order: 1; /* Aparece primero */
+    }
+
+    aside {
+      flex: 1; /* Ocupa menos espacio proporcionalmente */
+      order: 2; /* Aparece segundo */
+      background-color: #292929;
+      border: 1px solid #444444;
+      border-radius: 8px;
+      padding: 12px 15px;
+      color: #eeeeee;
+    }
+
+    /* CONTENIDO PRINCIPAL */
+    main > p {
+      color: #bdbdbd;
+      font-size: 11px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    /* ARTÍCULOS */
+    article {
+      background-color: #080808;
+      border: 1px solid #292929;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 15px;
+      min-width: 0;
+    }
+
+    article h2 {
+      font-size: 20px;
+      color: #f5f5f5;
+      margin: 0 0 5px;
+    }
+
+    article h3 {
+      font-size: 17px;
+      color: #f5f5f5;
+      margin: 0 0 5px;
+    }
+
+    article p {
+      font-size: 13px;
+      color: #d0d0d0;
+      margin: 5px 0;
+    }
+
+    article time {
+      color: #aaaaaa;
+    }
+
+    article h2 + p {
+      font-size: 11px;
+      color: #999999;
+    }
+
+    article img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    article figure {
+      margin: 12px 0;
+    }
+
+    article figure img {
+      max-height: 450px;
+    }
+
+    article figcaption {
+      font-size: 12px;
+      color: #bdbdbd;
+      margin-top: 5px;
+    }
+
+    article section {
+      margin-top: 15px;
+    }
+
+    article section p {
+      line-height: 1.6;
+    }
+
+    article footer {
+      margin-top: 15px;
+    }
+
+    article footer p {
+      font-size: 11px;
+      color: #aaaaaa;
+    }
+
+    article footer ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 0;
+    }
+
+    article footer a {
+      display: inline-block;
+      background-color: #292929;
+      color: #dddddd;
+      text-decoration: none;
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 12px;
+    }
+
+    article footer a:hover {
+      background-color: #1b4d73;
+      color: #ffffff;
+    }
+
+    main > article:nth-of-type(2),
+    main > article:nth-of-type(3) {
+      display: inline-block;
+      vertical-align: top;
+      width: calc(50% - 9px); 
+      margin-right: 10px;
+      padding: 10px;
+    }
+
+    main > article:nth-of-type(3) {
+      margin-right: 0;
+      width: calc(50% - 5px);
+    }
+
+    main > article:nth-of-type(2) img,
+    main > article:nth-of-type(3) img {
+      height: 190px;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    main > article:nth-of-type(2) h2,
+    main > article:nth-of-type(3) h2 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    main > article:nth-of-type(2) p,
+    main > article:nth-of-type(3) p {
+      font-size: 12px;
+    }
+
+
+    aside h2 {
+      font-size: 14px;
+      margin: 0 0 5px;
+      color: #eeeeee;
+    }
+
+    aside ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    aside li {
+      font-size: 12px;
+      line-height: 1.6;
+      color: #dddddd;
+    }
+
+    aside a {
+      color: #dddddd;
+      text-decoration: none;
+    }
+
+    aside a:hover {
+      color: #8bc9ff;
+      text-decoration: underline;
+    }
+
+
+    @media screen and (max-width: 600px) {
+      .container {
+        flex-direction: column;
+      }
+      
+      main {
+        order: 1;
+      }
+
+      aside {
+        order: 2;
+        margin-top: 15px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <h1>AULA DIGITAL</h1>
+    <p>Revista de educacion y tecnologia</p>
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Tecnologia</a></li>
+        <li><a href="#">Educacion</a></li>
+        <li><a href="#">Ciencia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <main>
+      <p>CONTENIDO PRINCIPAL</p>
+      <article>
+        <h2>La inteligencia artificial llega a las aulas</h2>
+        <p>Por Laura Gómez - <time datetime="2026-10-20">20 de octubre de 2026</time></p>
+        <figure>
+          <img src="resources/clase.png" alt="Clase usando inteligencia artificial">
+          <figcaption>El alumnado utiliza nuevas herramientas digitales para aprender.</figcaption>
+        </figure>
+        <p>La inteligencia artificial esta transformando la educacion. Cada vez más centros incorporan herramientas digitales para personalizar el aprendizaje y ayudar al profesorado.</p>
+  
+        <section>
+          <h3>Nuevas oportunidades educativas</h3>
+          <p>Las herramientas inteligentes pueden adoptar las actividades al ritmo de cada estudiante y facilitar el acceso a recursos educativos</p>
+        </section>
+        <section>
+          <h3>Retos y responsabilidades</h3>
+          <p>Su utilizacion requiere verificar la información, proteger los datos personales y aprender a utilizar la tecnologia de forma responsable</p>
+        </section>
+  
+        <footer>
+          <p>Etiquetas relacionadas:</p>
+          <ul>
+            <li><a href="#">Inteligencia artificial</a></li>
+            <li><a href="#">Educacion</a></li>
+            <li><a href="#">Tecnología</a></li>
+          </ul>
+        </footer>
+      </article>
+    </main>
+  
+    <aside>
+      <h2>Tambien te puede interesar</h2>
+      <ul>
+        <li><a href="#">Como estudiar mejor con herramientas digitales</a></li>
+        <li><a href="#">Cinco aplicaciones para organizar tus tareas</a></li>
+        <li><a href="#">Seguridad y privacidad en internet</a></li>
+      </ul>
+    </aside>
+  </div>
+
+</body>
+
+</html>
